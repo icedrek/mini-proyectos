@@ -2,7 +2,7 @@
 
 Mini proyectos de programación para aprender y practicar **Python**, **Kotlin**, **Java** y **Rust**.
 
-Cada proyecto nace como un reto sencillo: lo desarrollo, recibo una revisión con correcciones y mejoras, y la versión final queda guardada aquí.
+Cada proyecto nace como un reto sencillo: lo desarrollo, recibo una revisión con correcciones y mejoras, y las versiones quedan guardadas aquí para ver la evolución.
 
 ## Estructura
 
@@ -11,10 +11,23 @@ Cada proyecto nace como un reto sencillo: lo desarrollo, recibo una revisión co
 - `java/` — proyectos en Java
 - `rust/` — proyectos en Rust
 
-Dentro de cada carpeta, cada proyecto tiene su propia subcarpeta con el código y un README que explica el reto, los conceptos practicados y lo aprendido en la revisión.
+## Versiones de cada proyecto
+
+Dentro de cada lenguaje, cada proyecto tiene su propia carpeta con una subcarpeta por versión:
+
+```
+python/
+  adivina-el-numero/
+    README.md          <- el reto, los conceptos y qué cambió en cada revisión
+    v1-original/       <- mi primera versión, tal cual la entregué
+    v2-corregida/      <- tras aplicar las correcciones de la revisión
+    v3-mejorada/       <- mejoras opcionales, si las hay
+```
+
+Así se puede comparar el antes y el después de cada revisión, que es donde está el aprendizaje.
 
 ## Proyectos
 
-| Proyecto | Lenguaje | Conceptos | Estado |
+| Proyecto | Lenguaje | Conceptos | Versiones |
 |---|---|---|---|
 | _Aún ninguno_ | | | |
