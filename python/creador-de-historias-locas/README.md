@@ -21,7 +21,7 @@ Primer proyecto en Python: un programa de consola que hace unas preguntas divert
 ## Cómo ejecutarlo
 
 ```bash
-python v1-original/main.py
+python v2-corregida/main.py
 ```
 
 ## Versiones
@@ -38,6 +38,17 @@ Revisión de la v1:
 - Pendiente para la v2: corregir la anotación de tipos de `inputs()`, que devuelve seis valores y el último es un `STORY_END`.
 - Pendiente para la v2: pulir espacios y puntos duplicados, la concordancia de género y la ortografía de las plantillas y preguntas.
 
-### v2-corregida — pendiente
+### v2-corregida — entregada el 12 de diciembre de 2026
 
-Se añadirá cuando se apliquen las correcciones de la revisión, explicando aquí qué cambió respecto a la v1.
+Versión tras aplicar las correcciones de la revisión. Qué cambió respecto a la v1:
+
+- Nueva función `request_data()` que aplica `.strip()` y usa el valor por defecto también cuando la respuesta son solo espacios, sustituyendo los `if` repetidos.
+- El final se pide en su propia función `request_end()`, así que `inputs()` devuelve cinco textos y su anotación de tipos ya es correcta.
+- Cuatro finales a elegir (gracioso, feliz, épico y normal) con `match`, incluida la opción 4.
+- Nueva lista `GIROS` con cuatro opciones, de la que se elige una al azar con `choice()` en cada historia.
+- Al terminar se despide, acepta «s», «sí» y «si» para repetir, y pulsar Enter sin responder ya no repite el juego.
+- Se eliminaron algunos espacios y puntos duplicados de las plantillas.
+
+Comprobado ejecutando los finales 1, 2, 3 y 4, respuestas vacías y de solo espacios, repetición con «sí» y salida con «n».
+
+Mejoras opcionales para una posible v3: que cada giro sea un suceso distinto y no solo el anuncio de que ocurre, y terminar de pulir la ortografía, la concordancia de género y la puntuación de las plantillas y preguntas.
