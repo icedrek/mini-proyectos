@@ -38,6 +38,15 @@ Revisión de la v1:
 - Pendiente para la v2: mostrar también el valor numérico de cada tirada, no solo los puntos del dado.
 - Pendiente para la v2: limpiar el código muerto (la primera versión de `DADOS` entre comillas y `inicio_juego()`, que no se usa) y los nombres que ocultan la propia función `tirada` o el builtin `round`.
 
-### v2-corregida — pendiente
+### v2-corregida — entregada el 14 de diciembre de 2026
 
-Se añadirá cuando se apliquen las correcciones de la revisión, explicando aquí qué cambió respecto a la v1.
+Versión con las correcciones de la revisión de la v1 aplicadas:
+
+- El marcador se actualiza en la propia cabecera al cerrar cada ronda, reescribiendo su línea con secuencias ANSI (`actualizar_puntuacion()`), en lugar de esperar a la cabecera siguiente.
+- Ya no se pide Enter de «siguiente ronda» tras la quinta: se anuncia el fin de la partida y se pasa a la puntuación final.
+- Mensajes especiales cuando alguien saca un 6, distintos para el usuario y para el ordenador.
+- Cada tirada muestra también su valor numérico, no solo los puntos del dado.
+- Código muerto eliminado (la primera versión de `DADOS` entre comillas e `inicio_juego()`) y nombres corregidos: `ronda` en lugar de `round`, `valor_dado` en lugar de la variable local `tirada`, y `pintar_dado()` ya no recibe el parámetro `cara` que sobrescribía.
+- Anotaciones de tipos en `cabecera()` y `tirada()`, y acento en «PUNTUACIÓN FINAL».
+
+Comprobado jugando una partida completa: victoria 3-1 con un 6 del usuario celebrado y marcador correcto tras cada ronda.

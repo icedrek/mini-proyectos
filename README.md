@@ -31,4 +31,4 @@ Así se puede comparar el antes y el después de cada revisión, que es donde es
 | Proyecto | Lenguaje | Conceptos | Versiones |
 |---|---|---|---|
 | [Creador de historias locas](python/creador-de-historias-locas/) | Python | `input()`, f-strings, listas, `random.choice()`, bucle `while` | v1-original, v2-corregida |
-| [Duelo de dados](python/duelo-de-dados/) | Python | bucle `for`, `random.randint`, contadores, `if/elif/else` | v1-original |
+| [Duelo de dados](python/duelo-de-dados/) | Python | bucle `for`, `random.randint`, contadores, `if/elif/else` | v1-original, v2-corregida |
