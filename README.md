@@ -33,3 +33,4 @@ Así se puede comparar el antes y el después de cada revisión, que es donde es
 | [Creador de historias locas](python/creador-de-historias-locas/) | Python | `input()`, f-strings, listas, `random.choice()`, bucle `while` | v1-original, v2-corregida |
 | [Duelo de dados](python/duelo-de-dados/) | Python | bucle `for`, `random.randint`, contadores, `if/elif/else` | v1-original, v2-corregida |
 | [AoC 2026 día 1: Dusty Shed](python/advent-of-code-2026/day1-dusty-shed/) | Python | diccionarios, conteo de frecuencias, `sorted()`, `assert`, `Counter` | v1-original, v2-corregida |
+| [AoC 2026 día 2: Fulminating Farmland](kotlin/advent-of-code-2026/day2-fulminating-farmland/) | Kotlin | ciclo de colores, `indexOf()`, condicionales | v1-original |
