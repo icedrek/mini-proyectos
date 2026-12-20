@@ -42,3 +42,17 @@ Revisión y pendientes para la v2:
   la cadena; toca seguir cada letra hacia atrás hasta la semilla.
 - Sin pruebas con los ejemplos.
 - Usa `Integer` donde bastaría el primitivo `int`.
+
+### v2-corregida (20 de diciembre de 2026)
+
+Versión corregida tras la revisión:
+
+- Lee la entrada real desde `word_pass.txt` por etiquetas (`Seed`,
+  `Password start`, `Password length`) y la empaqueta en un `record Password`.
+- Corregido el trozo dentro de la semilla: ya devuelve el fragmento pedido
+  (inicio 1, longitud 3 → `abc`).
+- Parte 1 correcta en el ejemplo del enunciado (`abcde`, inicio 60, longitud 8
+  → `dceacbed`, verificado replicando la lógica).
+
+La parte 2 no está incluida: decidí cerrar el reto así el 20 de diciembre de
+2026 y pasar al siguiente. Tampoco lleva pruebas con los ejemplos.
