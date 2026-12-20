@@ -28,6 +28,14 @@ Revisión de la v1:
 - Pendiente para la v2: el fichero mezcla `fun main()` con llamadas sueltas al final (`main()` y `test(lInputs)`), que solo valen en un script `.kts`; en un `.kt` normal no compila. Dejar un único `main()` que llame a las pruebas y resuelva la entrada.
 - Mejoras: la distancia entre dos colores se puede unificar en una fórmula con módulo, `(nuevo - actual + 5) % 6 + 1`, que también cubre la primera instrucción partiendo del rojo; las pruebas quedan más claras como pares entrada/esperado con `check()` que con la cadena de `if/else if` comparando contra `lInputs[0..3]`.
 
-### v2-corregida — pendiente
+### v2-corregida — entregada el 20 de diciembre de 2026
 
-Se añadirá cuando se apliquen las correcciones de la revisión, explicando aquí qué cambió respecto a la v1.
+Versión corregida tras la revisión de la v1, tal cual se entregó. Qué cambió:
+
+- Un único `main()`, sin las llamadas sueltas de script al final del fichero.
+- Lee el programa real desde `input_day2.txt` (con aviso si el fichero no existe) en lugar de resolver solo los ejemplos fijos.
+- Las pruebas son un mapa entrada → esperado (`"obbvb" to 16`, `"roygbv" to 11`, `"vbgyor" to 30`, `"vvvvvv" to 35`) recorrido en un bucle, en lugar de la cadena de `if/else if`.
+- El salto entre colores se calcula con módulo, `(nuevo - actual).mod(6)`, con el caso de mismo color costando la vuelta completa de 6; la secuencia vacía devuelve 0.
+- La parte 1 es correcta: reproduce los cuatro ejemplos del enunciado (16, 11, 30 y 35). Como en la v1, la lógica se verificó replicándola, sin compilar Kotlin en el entorno de revisión.
+
+La parte 2 (reordenar el programa para maximizar la distancia) no se incluyó: Gabi decidió cerrar el reto así el 20 de diciembre de 2026 y pasar al siguiente de la cola.
